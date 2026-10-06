@@ -7,7 +7,7 @@
 - 백오피스 **8종** (관리자)
 
 ## 기술 스택
-- **Next.js 14 (App Router)** + TypeScript
+- **React · Next.js 14 (App Router)** + TypeScript
 - Tailwind CSS
 - TanStack Query (서버 상태) · Zustand (인증·전역 UI) · React Hook Form + Zod
 
